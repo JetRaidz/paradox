@@ -36,7 +36,8 @@ disabled_commands = {
     'names',
     'piggybank',
     'quote',
-    'secho'
+    'secho',
+    'sticker'
 }
 
 
